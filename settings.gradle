@@ -1,0 +1,2 @@
+include ':app', ':photoeditor', ':gpu-image', ':filepicker', ':momentz'
+include ':socialview', ':socialviewcommons'

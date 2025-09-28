@@ -1,0 +1,179 @@
+ECLIPSE ANDROID PROJECT IMPORT SUMMARY
+======================================
+
+Ignored Files:
+--------------
+The following files were *not* copied into the new Gradle project; you
+should evaluate whether these are still needed in your project and if
+so manually move them:
+
+* .gitignore
+* build.gradle.kts
+* build/
+* build/.transforms/
+* build/.transforms/dc384e47bb1bcbe786f79240e6c75902.bin
+* build/.transforms/dc384e47bb1bcbe786f79240e6c75902/
+* build/.transforms/dc384e47bb1bcbe786f79240e6c75902/classes/
+* build/.transforms/dc384e47bb1bcbe786f79240e6c75902/classes/classes.dex
+* build/intermediates/
+* build/intermediates/aapt_friendly_merged_manifests/
+* build/intermediates/aapt_friendly_merged_manifests/debug/
+* build/intermediates/aapt_friendly_merged_manifests/debug/aapt/
+* build/intermediates/aapt_friendly_merged_manifests/debug/aapt/AndroidManifest.xml
+* build/intermediates/aapt_friendly_merged_manifests/debug/aapt/output.json
+* build/intermediates/annotation_processor_list/
+* build/intermediates/annotation_processor_list/debug/
+* build/intermediates/annotation_processor_list/debug/annotationProcessors.json
+* build/intermediates/compile_library_classes/
+* build/intermediates/compile_library_classes/debug/
+* build/intermediates/compile_library_classes/debug/classes.jar
+* build/intermediates/compile_only_not_namespaced_r_class_jar/
+* build/intermediates/compile_only_not_namespaced_r_class_jar/debug/
+* build/intermediates/compile_only_not_namespaced_r_class_jar/debug/R.jar
+* build/intermediates/compile_symbol_list/
+* build/intermediates/compile_symbol_list/debug/
+* build/intermediates/compile_symbol_list/debug/R.txt
+* build/intermediates/compiled_local_resources/
+* build/intermediates/compiled_local_resources/debug/
+* build/intermediates/compiled_local_resources/debug/out/
+* build/intermediates/compiled_local_resources/debug/out/drawable-hdpi-v4_socialview_ic_mention_placeholder.png.flat
+* build/intermediates/compiled_local_resources/debug/out/drawable-mdpi-v4_socialview_ic_mention_placeholder.png.flat
+* build/intermediates/compiled_local_resources/debug/out/drawable-xhdpi-v4_socialview_ic_mention_placeholder.png.flat
+* build/intermediates/compiled_local_resources/debug/out/drawable-xxhdpi-v4_socialview_ic_mention_placeholder.png.flat
+* build/intermediates/compiled_local_resources/debug/out/drawable-xxxhdpi-v4_socialview_ic_mention_placeholder.png.flat
+* build/intermediates/compiled_local_resources/debug/out/layout_socialview_layout_hashtag.xml.flat
+* build/intermediates/compiled_local_resources/debug/out/layout_socialview_layout_mention.xml.flat
+* build/intermediates/incremental/
+* build/intermediates/incremental/debug-mergeNativeLibs/
+* build/intermediates/incremental/debug-mergeNativeLibs/merge-state
+* build/intermediates/incremental/mergeDebugJniLibFolders/
+* build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+* build/intermediates/incremental/mergeDebugShaders/
+* build/intermediates/incremental/mergeDebugShaders/merger.xml
+* build/intermediates/incremental/packageDebugAssets/
+* build/intermediates/incremental/packageDebugAssets/merger.xml
+* build/intermediates/incremental/packageDebugResources/
+* build/intermediates/incremental/packageDebugResources/compile-file-map.properties
+* build/intermediates/incremental/packageDebugResources/merged.dir/
+* build/intermediates/incremental/packageDebugResources/merged.dir/values/
+* build/intermediates/incremental/packageDebugResources/merged.dir/values/values.xml
+* build/intermediates/incremental/packageDebugResources/merger.xml
+* build/intermediates/javac/
+* build/intermediates/javac/debug/
+* build/intermediates/javac/debug/classes/
+* build/intermediates/javac/debug/classes/com/
+* build/intermediates/javac/debug/classes/com/hendraanggrian/
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/Hashtag.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/HashtagArrayAdapter$ViewHolder.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/HashtagArrayAdapter.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/Hashtagable.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/Mention.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/MentionArrayAdapter$1.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/MentionArrayAdapter$CropCircleTransformation.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/MentionArrayAdapter$ViewHolder.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/MentionArrayAdapter.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/Mentionable.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/SocialArrayAdapter$1.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/SocialArrayAdapter$SocialFilter.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/SocialArrayAdapter.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/SocialAutoCompleteTextView$1.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/SocialAutoCompleteTextView$CharTokenizer.class
+* build/intermediates/javac/debug/classes/com/hendraanggrian/appcompat/widget/SocialAutoCompleteTextView.class
+* build/intermediates/library_java_res/
+* build/intermediates/library_java_res/debug/
+* build/intermediates/library_java_res/debug/res.jar
+* build/intermediates/library_manifest/
+* build/intermediates/library_manifest/debug/
+* build/intermediates/library_manifest/debug/AndroidManifest.xml
+* build/intermediates/local_only_symbol_list/
+* build/intermediates/local_only_symbol_list/debug/
+* build/intermediates/local_only_symbol_list/debug/R-def.txt
+* build/intermediates/manifest_merge_blame_file/
+* build/intermediates/manifest_merge_blame_file/debug/
+* build/intermediates/manifest_merge_blame_file/debug/manifest-merger-blame-debug-report.txt
+* build/intermediates/merged_manifests/
+* build/intermediates/merged_manifests/debug/
+* build/intermediates/merged_manifests/debug/output.json
+* build/intermediates/navigation_json/
+* build/intermediates/navigation_json/debug/
+* build/intermediates/navigation_json/debug/navigation.json
+* build/intermediates/packaged_res/
+* build/intermediates/packaged_res/debug/
+* build/intermediates/packaged_res/debug/drawable-hdpi-v4/
+* build/intermediates/packaged_res/debug/drawable-hdpi-v4/socialview_ic_mention_placeholder.png
+* build/intermediates/packaged_res/debug/drawable-mdpi-v4/
+* build/intermediates/packaged_res/debug/drawable-mdpi-v4/socialview_ic_mention_placeholder.png
+* build/intermediates/packaged_res/debug/drawable-xhdpi-v4/
+* build/intermediates/packaged_res/debug/drawable-xhdpi-v4/socialview_ic_mention_placeholder.png
+* build/intermediates/packaged_res/debug/drawable-xxhdpi-v4/
+* build/intermediates/packaged_res/debug/drawable-xxhdpi-v4/socialview_ic_mention_placeholder.png
+* build/intermediates/packaged_res/debug/drawable-xxxhdpi-v4/
+* build/intermediates/packaged_res/debug/drawable-xxxhdpi-v4/socialview_ic_mention_placeholder.png
+* build/intermediates/packaged_res/debug/layout/
+* build/intermediates/packaged_res/debug/layout/socialview_layout_hashtag.xml
+* build/intermediates/packaged_res/debug/layout/socialview_layout_mention.xml
+* build/intermediates/packaged_res/debug/values/
+* build/intermediates/packaged_res/debug/values/values.xml
+* build/intermediates/runtime_library_classes/
+* build/intermediates/runtime_library_classes/debug/
+* build/intermediates/runtime_library_classes/debug/classes.jar
+* build/intermediates/symbol_list_with_package_name/
+* build/intermediates/symbol_list_with_package_name/debug/
+* build/intermediates/symbol_list_with_package_name/debug/package-aware-r.txt
+* build/kotlin/
+* build/kotlin/compileDebugKotlin/
+* build/kotlin/compileDebugKotlin/build-history.bin
+* build/kotlin/compileDebugKotlin/last-build.bin
+* build/outputs/
+* build/outputs/logs/
+* build/outputs/logs/manifest-merger-debug-report.txt
+* res-public/
+* res-public/values/
+* res-public/values/public-drawables.xml
+* res-public/values/public-layouts.xml
+* res-public/values/public-plurals.xml
+* res-public/values/public-strings.xml
+* socialview-commons.iml
+* tests/
+* tests/AndroidManifest.xml
+* tests/res/
+* tests/res/layout/
+* tests/res/layout/activity_instrumented.xml
+* tests/res/layout/item_person.xml
+* tests/src/
+* tests/src/com/
+* tests/src/com/hendraanggrian/
+* tests/src/com/hendraanggrian/appcompat/
+* tests/src/com/hendraanggrian/appcompat/socialview/
+* tests/src/com/hendraanggrian/appcompat/socialview/commons/
+* tests/src/com/hendraanggrian/appcompat/socialview/commons/InstrumentedTest.kt
+* tests/src/com/hendraanggrian/appcompat/socialview/commons/Person.kt
+* tests/src/com/hendraanggrian/appcompat/socialview/commons/PersonAdapter.kt
+* tests/src/com/hendraanggrian/appcompat/socialview/commons/activity/
+* tests/src/com/hendraanggrian/appcompat/socialview/commons/activity/InstrumentedActivity.kt
+
+Moved Files:
+------------
+Android Gradle projects use a different directory structure than ADT
+Eclipse projects. Here's how the projects were restructured:
+
+* AndroidManifest.xml => socialviewcommons/src/main/AndroidManifest.xml
+* res/ => socialviewcommons/src/main/res/
+* src/ => socialviewcommons/src/main/java/
+
+Next Steps:
+-----------
+You can now build the project. The Gradle project needs network
+connectivity to download dependencies.
+
+Bugs:
+-----
+If for some reason your project does not build, and you determine that
+it is due to a bug or limitation of the Eclipse to Gradle importer,
+please file a bug at http://b.android.com with category
+Component-Tools.
+
+(This import summary is for your information only, and can be deleted
+after import once you are satisfied with the results.)
